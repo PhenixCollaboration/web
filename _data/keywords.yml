@@ -52,156 +52,232 @@
 - name : athic25
   description: '10th Asian Triangle Heavy-Ion Conference (2025)'
   category: conference
+  url: 'https://indico.cern.ch/event/1424442/'
+  year: 2025
 
 - name : aum25
   description: 'RHIC & AGS Annual Users Meeting (2025)'
   category: conference
+  url: 'https://www.bnl.gov/rhicagsaum/'
+  year: 2025
 
 - name : baldin25
   description: 'International Baldin Seminar on High-Energy Physics Problems (2025)'
   category: conference
+  url: 'https://indico.jinr.ru/event/5429/'
+  year: 2025
 
 - name : dis25
   description: 'Deep-Inelastic Scattering (2025)'
   category: conference
+  url: 'https://indico.cern.ch/event/1436959/'
+  year: 2025
 
 - name : ghp25
   description: 'APS Topical Group on Hadronic Physics (2025)'
   category: conference
+  url: 'https://indico.jlab.org/event/868/'
+  year: 2025
 
 - name : hepch25
   description: 'High Energy Particle and Nuclear Physics in the LHC Era (2025)'
   category: conference
+  url: 'https://indico.global/event/8670/'
+  year: 2025
 
 - name : hotjets25
   description: 'Hot Jets: High Temperature QCD with Jets (2025)'
   category: conference
+  url: 'https://indico.global/event/1374/'
+  year: 2025
 
 - name : hq25
   description: 'Hot Quarks (2025)'
   category: conference
+  url: 'https://indico.cern.ch/event/1467925/'
+  year: 2025
 
 - name : icnfp25
   description: 'International Conference on New Frontiers in Physics (2025)'
   category: conference
+  url: 'https://indico.cern.ch/event/1457095/'
+  year: 2025
 
 - name : inpc25
   description: 'International Nuclear Physics Conference (2025)'
   category: conference
+  url: 'https://indico.ibs.re.kr/event/701/'
+  year: 2025
 
 - name : is25
   description: 'Initial Stages (2025)'
   category: conference
+  url: 'https://indico.cern.ch/event/1479384/'
+  year: 2025
 
 - name : ismd25
   description: 'International Symposium on Multiparticle Dynamics (2025)'
   category: conference
+  url: 'https://indico.cern.ch/event/1371434/'
+  year: 2025
 
 - name : moriond25
   description: 'Rencontres de Moriond 2025: QCD and High Energy Interactions'
   category: conference
+  url: 'https://indico.cern.ch/event/1480248/'
+  year: 2025
 
 - name : newtrends25
   description: 'New Trends in High-Energy Physics (2025)'
   category: conference
+  url: 'https://indico.cern.ch/event/1501140/'
+  year: 2025
 
 - name : qm25
   description: 'Quark Matter (2025)'
   category: conference
+  url: 'https://indico.cern.ch/event/1334113/'
+  year: 2025
 
 - name : qwg25
   description: 'Quarkonium Working Group Workshop (2025)'
   category: conference
+  url: 'https://indico.cern.ch/event/1539475/'
+  year: 2025
 
 - name : spin25
   description: 'International Symposium on Spin Physics'
   category: conference
+  url: 'https://indico.ihep.ac.cn/event/22189/'
+  year: 2025
 
 - name : zs25
   description: 'Zimanyi School 2025'
   category: conference
+  url: 'https://zimanyischool.kfki.hu/25/'
+  year: 2025
 
 # 2024
 
 - name : tdhep24
   description: 'Triggering Discoveries in High Energy Physics (2024)'
   category: conference
+  url: 'https://indico.cern.ch/event/1361472/'
+  year: 2024
 
 - name : hfwinc24
   description: 'Heavy Flavour Production in Nuclear Collisions (2024)'
   category: conference
+  url: 'https://indico.cern.ch/event/1429980/'
+  year: 2024
 
 - name : zs24
   description: Zimanyi School 2024
   category: conference
+  url: 'http://zimanyischool.kfki.hu/24/'
+  year: 2024
 
 - name : pic24
   description: International Symposium on Physics in Collision 2024
   category: conference
+  url: 'https://indico.cern.ch/event/1414470/'
+  year: 2024
 
 - name : dphep24
   description: DPHEP Collaboration Meeting (2024)
   category: conference
+  url: 'https://indico.cern.ch/event/1432766/'
+  year: 2024
 
 - name : hp24
   description: Hard Probes (2024)
   category: conference
+  url: 'https://indico.cern.ch/event/1339555/'
+  year: 2024
 
 - name : newtrends24
   description: New Trends in High Energy and Low-x Physics (2024)
   category: conference
+  url: 'https://indico.cern.ch/event/1353482/'
+  year: 2024
 
 - name : icnfp24
   description: International Conference on New Frontiers in Physics (2024)
   category: conference
+  url: 'https://indico.cern.ch/event/1307446/'
+  year: 2024
 
 - name : int24
   description: 'INT Heavy Ion Physics in the EIC Era (2024)'
   category: conference
+  url: 'https://www.int.washington.edu/programs-and-workshops/24-2b'
+  year: 2024
 
 - name : ichep24
   description: 'International Conference on High Energy Physics (2024)'
   category: conference
+  url: 'https://indico.cern.ch/event/1291157/'
+  year: 2024
 
 - name : nucleus24
   description: 'Nucleus (2024)'
   category: conference
+  url: 'https://indico.jinr.ru/event/4304/'
+  year: 2024
 
 - name : qnp24
   description: 'Conf. on Quarks and Nuclear Physics (2024)'
   category: conference
+  url: 'https://indico.icc.ub.edu/event/180/overview'
+  year: 2024
 
 - name : aum24
   description: 'RHIC & AGS Annual Users Meeting (2024)'
   category: conference
+  url: 'https://indico.bnl.gov/event/22687/'
+  year: 2024
 
 - name : trans24
   description: 'Transversity 2024'
   category: conference
+  url: 'https://agenda.infn.it/event/38132/'
+  year: 2024
 
-- name : sqm24 
-  description: Strangeness in Quark Matter 2022
+- name : sqm24
+  description: Strangeness in Quark Matter 2024
   category: conference
+  url: 'https://indico.in2p3.fr/event/29792/'
+  year: 2024
 
 - name : acat24
   description: ACAT 2024
   category: conference
+  url: 'https://indico.cern.ch/event/1330797/'
+  year: 2024
 
 - name : qwg24
   description: 16th International Workshop on Heavy Quarkonium (2024)
   category: conference
+  url: 'https://indico.cern.ch/event/1226860/'
+  year: 2024
 
 - name : dis24
   description: Deep Inelastic Scattering (2024)
   category: conference
+  url: 'https://lpsc-indico.in2p3.fr/event/3268/'
+  year: 2024
 
 - name : moriond24
   description: 'Rencontres de Moriond 2024'
   category: conference
+  url: 'https://moriond.in2p3.fr/2024/QCD/'
+  year: 2024
 
 - name : wwnd24
   description: The 39th Winter Workshop on Nuclear Dynamics (2024)
   category: conference
+  url: 'https://indico.cern.ch/event/1345629/'
+  year: 2024
 
 
 # 2023
@@ -209,128 +285,190 @@
 - name : zs23
   description: Zimanyi School 2023
   category: conference
+  url: 'http://zimanyischool.kfki.hu/23/'
+  year: 2023
 
 - name : pic23
   description: International Symposium on Physics in Collision 2023
   category: conference
+  url: 'https://indico.cern.ch/event/1190468/'
+  year: 2023
 
 - name : spin23
   description: 'Spin 2023'
   category: conference
+  url: 'https://indico.jlab.org/event/663/'
+  year: 2023
 
 - name : qm23
   description: Quark Matter 2023
   category: conference
+  url: 'https://indico.cern.ch/event/1139644/'
+  year: 2023
 
 - name : lomcon23
   description: 'Lomonosov Conference 2023'
   category: conference
+  url: 'https://lomcon.ru/'
+  year: 2023
 
 - name : ismd23
   description: 'International Symposium on Multiparticle Dynamics (2023)'
   category: conference
+  url: 'https://indico.cern.ch/event/1258038/'
+  year: 2023
 
 - name : aum23
   description: 'RHIC & AGS Annual Users Meeting (2023)'
   category: conference
+  url: 'https://indico.bnl.gov/event/18938/'
+  year: 2023
 
 - name : icnfp23 
   description: International Conference on New Frontiers in Physics (2023)
   category: conference
+  url: 'https://indico.cern.ch/event/1199102/'
+  year: 2023
 
 - name : iwhss23
   description: 19th International Workshop on Hadron Structure and Spectroscopy
   category: conference
+  url: 'https://indico.cern.ch/event/1250132/'
+  year: 2023
 
 - name : is23
   description: Initial Stages (2023)
   category: conference
+  url: 'https://indico.cern.ch/event/1043736/'
+  year: 2023
 
 - name : pv23
   description: Adding Value (to) and Preserving Scientific and Technical Data (2023)
   category: conference
+  url: 'https://indico.cern.ch/event/1188041/'
+  year: 2023
 
 - name : hp23
   description: Hard Probes (2023)
   category: conference
+  url: 'https://wwuindico.uni-muenster.de/event/1409/'
+  year: 2023
 
 - name : dis23
   description: Deep Inelastic Scattering (2023)
   category: conference
+  url: 'https://indico.cern.ch/event/1199314/'
+  year: 2023
 
 - name : moriond23
   description: 'Rencontres de Moriond 2023'
   category: conference
+  url: 'https://moriond.in2p3.fr/2023/QCD/'
+  year: 2023
 
 - name : hepch23
   description: High Energy Physics in the LHC Era (HEPChile) 2023
   category: conference
+  url: 'https://indico.cern.ch/event/1158681'
+  year: 2023
 
 - name : wwnd23
   description: The 38th Winter Workshop on Nuclear Dynamics (2023)
   category: conference
+  url: 'https://indico.cern.ch/event/1196342'
+  year: 2023
 
 - name : llwi23
   description: Lake Louise Winter Institute 2023
   category: conference
+  url: 'https://uofa.ualberta.ca/physics/research/lake-louise-winter-institute'
+  year: 2023
 
 # 2022
 
 - name : zs22
   description: Zimanyi School 2022
   category: conference
+  url: 'http://zimanyischool.kfki.hu/22/'
+  year: 2022
 
 - name : icppa22
   description: Int. Conference of Particle Physics and Astrophysics 2022
   category: conference
+  url: 'https://indico.particle.mephi.ru/event/275/'
+  year: 2022
 
 - name : cpod22
   description: Critical Point and Onset of Deconfinement 2022
   category: conference
+  url: 'https://indico.cern.ch/event/1186000/'
+  year: 2022
 
 - name : eunpc22
   description: European Nuclear Physics Conference 2022
   category: conference
+  url: 'https://indico.cern.ch/event/1104299/'
+  year: 2022
 
 - name : hq22
   description: Hot Quarks 2022
   category: conference
+  url: 'https://indico.bnl.gov/event/7770/'
+  year: 2022
 
 - name : inpc22
   description: International Nuclear Physics Conference 2022
   category: conference
+  url: 'https://inpc2022.org/'
+  year: 2022
 
 - name: icnfp22
   description: 'International Conference on New Frontiers in Physics (2022)'
   category: conference
+  url: 'https://indico.cern.ch/event/1133591/'
+  year: 2022
 
 - name : qnp22
   description: 'Conf. on Quarks and Nuclear Physics (2022)'
   category: conference
+  url: 'https://indico.jlab.org/event/344/'
+  year: 2022
 
 - name : cipanp22
   description: 'Conf. on the Intersections of Particle And Nuclear Physics (2022)'
   category: conference
+  url: 'https://agenda.hep.wisc.edu/event/1644/'
+  year: 2022
 
 - name : hfwinc22
   description: 'Heavy Flavour Production in Nuclear Collisions (2022)'
   category: conference
+  url: 'https://indico.cern.ch/event/883427/'
+  year: 2022
 
 - name : ismd22
   description: 'International Symposium on Multiparticle Dynamics (2022)'
   category: conference
+  url: 'https://indico.cern.ch/event/1015549/'
+  year: 2022
 
 - name : sqm22
   description: 'Strangeness in Quark Matter 2022'
   category: conference
+  url: 'https://indico.cern.ch/event/1037821/'
+  year: 2022
 
 - name : aum22
   description: 'RHIC & AGS Annual Users Meeting (2022)'
   category: conference
+  url: 'https://indico.bnl.gov/event/15479/'
+  year: 2022
 
 - name : trans22
   description: 'Transversity 2022'
   category: conference
+  url: 'https://agenda.infn.it/event/19219/'
+  year: 2022
 
 - name : school22
   description: 'PHENIX School 2022'
@@ -339,31 +477,46 @@
 - name : dis22
   description: Deep Inelastic Scattering (2022)
   category: conference
+  url: 'https://indico.cern.ch/event/1072533/'
+  year: 2022
 
 - name : qm22
   description: Quark Matter 2022
   category: conference
+  url: 'https://indico.cern.ch/event/895086/'
+  year: 2022
+  authors: 'https://doi.org/10.5281/zenodo.7430208'
 
 - name : moriond22
   description: 'Rencontres de Moriond 2022'
   category: conference
+  url: 'https://moriond.in2p3.fr/2022/QCD/'
+  year: 2022
 
 - name : wwnd22
   description: The 37th Winter Workshop on Nuclear Dynamics (2022)
   category: conference
+  url: 'https://indico.cern.ch/event/1039540/'
+  year: 2022
 
 - name : llwi22
   description: Lake Louise Winter Institute 2022
   category: conference
+  url: 'https://indico.cern.ch/event/1075471/'
+  year: 2022
 
 # 2021
 - name: icnfp21
   description: 'International Conference on New Frontiers in Physics (2021)'
   category: conference
+  url: 'https://indico.cern.ch/event/1025480/'
+  year: 2021
 
 - name: panic21
   description: 'Particles and Nuclei International Conference 2021'
   category: conference
+  url: 'https://indico.lip.pt/event/592/'
+  year: 2021
 
 - name: lomcon21
   description: 'Lomonosov Conference 2021'
@@ -376,71 +529,105 @@
 - name : ismd21
   description: 'International Symposium on Multiparticle Dynamics (2021)'
   category: conference
+  url: 'https://indico.cern.ch/event/848680/'
+  year: 2021
 
 - name : qchs21
   description: 'Quark Confinement and the Hadron Spectrum (2021)'
   category: conference
+  url: 'https://indico.uis.no/event/12/overview'
+  year: 2021
 
 - name : aum21
   description: 'RHIC & AGS Annual Users Meeting (2021)'
   category: conference
+  url: 'https://indico.bnl.gov/event/11322/'
+  year: 2021
 
 - name : charm21
   description: '10th International Workshop on CHARM Physics'
   category: conference
+  url: 'https://indico.nucleares.unam.mx/event/1488/overview'
+  year: 2021
 
 - name : sqm21
   description: 'Strangeness in Quark Matter 2021'
   category: conference
+  url: 'https://indico.cern.ch/event/985652/overview'
+  year: 2021
 
 - name : moriond21
   description: 'Rencontres de Moriond 2021'
   category: conference
+  url: 'http://moriond.in2p3.fr/2021/'
+  year: 2021
 
 - name : qat21
   description: Quarkonia as Tools (2021)
   category: conference
+  url: 'https://indico.cern.ch/event/983750/'
+  year: 2021
 
 - name : fwph21
   description: Workshop on forward physics and QCD (2021)
   category: conference
+  url: 'https://indico.cern.ch/event/947406/'
+  year: 2021
 
 - name : is21
   description: Initial Stages (2021)
   category: conference
+  url: 'https://indico.cern.ch/event/854124/'
+  year: 2021
 
 - name : dis21
   description: Deep Inelastic Scattering (2021)
   category: conference
+  url: 'https://indico.bnl.gov/event/9726/'
+  year: 2021
 
 # 2020
 - name : aum20
   description: 'RHIC & AGS Annual Users Meeting (2020)'
   category: conference
+  url: 'https://indico.bnl.gov/event/9385/'
+  year: 2020
 
 - name : zs20
   description: Zimányi School 2020
   category: conference
+  url: 'https://indico.cern.ch/event/980953/'
+  year: 2020
 
 - name : iwhss20
   description: 17th International Workshop on Hadron Structure and Spectroscopy
   category: conference
+  url: 'https://agenda.infn.it/event/20446/'
+  year: 2020
 
 - name : wwnd20
   description: The 36th Winter Workshop on Nuclear Dynamics (2020)
   category: conference
+  url: 'https://indico.cern.ch/event/841247/'
+  year: 2020
 
 - name : sfjhf20
   description: Santa Fe Jets and Heavy Flavor Workshop 2020
   category: conference
+  url: 'https://indico.fnal.gov/event/22233/'
+  year: 2020
 
 - name : dnp20
   description: DNP (2020)
   category: conference
+  url: 'http://tigers.phys.lsu.edu/dnp2020/'
+  year: 2020
 
 - name : hp20
   description: Hard Probes (2020)
   category: conference
+  url: 'https://indico.cern.ch/event/751767/'
+  year: 2020
 
 # 2019
 - name : school19
@@ -450,116 +637,172 @@
 - name : is19
   description: Initial Stages (2019)
   category: conference
+  url: 'https://www.bnl.gov/is2019/'
+  year: 2019
 
 - name : icnfp19
   description: International Conference on New Frontiers in Physics (2019)
   category: conference
+  url: 'https://indico.cern.ch/event/754973/'
+  year: 2019
 
 - name : ismd19
   description: International Symposium on Multiparticle Dynamics (2019)
   category: conference
+  url: 'https://indico.cern.ch/event/761800'
+  year: 2019
 
 - name : iwmpi19
   description:  Int. Workshop on Multiple Partonic Interactions at the LHC 2019
   category: conference
+  url: 'https://indico.cern.ch/event/816226/'
+  year: 2019
 
 - name : dnp19
   description: DNP (2019)
   category: conference
+  url: 'https://dnp2019.columbian.gwu.edu/'
+  year: 2019
 
 - name : qm19
   description: Quark Matter 2019
   category: conference
+  url: 'https://indico.cern.ch/event/792436/'
+  year: 2019
 
 - name : pic19
   description: International Symposium on Physics in Collision 2019
   category: conference
+  url: 'http://hep5.phys.ntu.edu.tw/indico/event/364/overview'
+  year: 2019
 
 - name : llwi19
   description: Lake Louise Winter Institute 2019
   category: conference
+  url: 'https://indico.cern.ch/event/760557/'
+  year: 2019
 
 - name : zs19
   description: Zimányi School 2019
   category: conference
+  url: 'https://indico.cern.ch/event/867085/'
+  year: 2019
 
 - name : aum19
   description: 'RHIC & AGS Annual Users Meeting (2019)'
   category: conference
+  url: 'https://www.bnl.gov/aum2019/'
+  year: 2019
 
 - name : sqm19
   description: 'Strangeness in Quark Matter 2019'
   category: conference
+  url: 'https://indico.cern.ch/event/755366/'
+  year: 2019
 
 - name : sfjhf19
   description: Sante Fe Jets and Heavy Flavor Workshop 2019
   category: conference
+  url: 'https://conferences.pa.ucla.edu/jet19/'
+  year: 2019
 
 - name : ghp19
   description: '8th Workshop of the APS Topical Group on Hadronic Physics (2019)'
   category: conference
+  url: 'https://indico.jlab.org/event/282/'
+  year: 2019
 
 - name : moriond19
   description: 'Rencontres de Moriond 2019'
   category: conference
+  url: 'http://moriond.in2p3.fr/2019/'
+  year: 2019
 
 - name : dis19
   description: Deep Inelastic Scattering (2019)
   category: conference
+  url: 'https://indico.cern.ch/event/749003/'
+  year: 2019
 
 - name : hptlhc19
   description: High pT physics in the RHIC/LHC era (2019)
   category: conference
+  url: 'https://indico.cern.ch/event/730616/'
+  year: 2019
 
 - name : wwnd19
   description: The 35th Winter Workshop on Nuclear Dynamics (2019)
   category: conference
+  url: 'https://indico.cern.ch/event/766194/'
+  year: 2019
 
 - name : wpcf19
   description: Workshop on Particle Correlations and Femtoscopy (2019)
   category: conference
+  url: 'http://theor.jinr.ru/~wpcf2019/'
+  year: 2019
 
 - name : qfthep19
   description: International Workshop on High Energy Physics and Quantum Field Theory 2019
   category: conference
+  url: 'http://qfthep.sinp.msu.ru/'
+  year: 2019
 
 # 2018
 
 - name : cpod18
   description: Critical point and Onset of Deconfinement (2018)
   category: conference
+  url: 'https://indico.cern.ch/event/760216/'
+  year: 2018
 
 - name : wwnd18
   description: The 34th Winter Workshop on Nuclear Dynamics (2018)
   category: conference
+  url: 'https://indico.cern.ch/event/664310/'
+  year: 2018
 
 - name: dis18
   description: 'Deep Inelastic Scattering (2018)'
   category: conference
+  url: 'https://indico.cern.ch/event/656250/'
+  year: 2018
 
 - name: moriond18
   description: 'Rencontres de Moriond 2018'
   category: conference
+  url: 'https://moriond.in2p3.fr/QCD/2018/index.html'
+  year: 2018
 
 - name : cipanp18
   description: 'Conf. on the Intersections of Particle And Nuclear Physics (2018)'
   category: conference
+  url: 'https://cipanp18.berkeley.edu/'
+  year: 2018
 
 - name : ismd18
   description: 'International Symposium on Multiparticle Dynamics (2018)'
   category: conference
+  url: 'https://www.physics.nus.edu.sg/ismd2018/'
+  year: 2018
   
 - name: icnfp18
   description: International Conference on New Frontiers in Physics (2018)
   category: conference
+  url: 'https://indico.cern.ch/event/663474/'
+  year: 2018
 
 - name : zs18
   description: Zimányi School 2018
   category: conference
+  url: 'http://zimanyischool.kfki.hu/18/'
+  year: 2018
 
 - name: hq18
   description: 'Hot Quarks 2018'
   category: conference
+  url: 'https://indico.cern.ch/event/703015/'
+  year: 2018
 
 - name : school18
   description: 'PHENIX School 2018'
@@ -568,122 +811,180 @@
 - name : aum18
   description: 'RHIC & AGS Annual Users Meeting (2018)'
   category: conference
+  url: 'https://www.bnl.gov/aum2018/index.php'
+  year: 2018
 
 - name : wpcf18
   description: Workshop on Particle Correlations and Femtoscopy (2018)
   category: conference
+  url: 'https://indico.ifj.edu.pl/event/199/overview'
+  year: 2018
 
 - name : hp18
   description: Hard Probes (2018)
   category: conference
+  url: 'https://indico.cern.ch/event/634426/'
+  year: 2018
 
 - name : qm18
   description: Quark Matter 2018
   category: conference
+  url: 'https://indico.cern.ch/event/656452/'
+  year: 2018
 
 # 2017
 - name : cpod17
   description: Critical Point and Onset of Deconfinement (2017)
   category: conference
+  url: 'https://inspirehep.net/conferences/1516527'
+  year: 2017
 
 - name : epshep17
   description: 'EPS HEP 2017'
   category: conference
+  url: 'https://indico.cern.ch/event/466934/'
+  year: 2017
 
 - name : aum17
   description: 'RHIC & AGS Annual Users Meeting (2017)'
   category: conference
+  url: 'https://www.bnl.gov/aum2017/'
+  year: 2017
 
 - name : wpcf17
   description: Workshop on Particle Correlations and Femtoscopy (2017)
   category: conference
+  url: 'https://indico.cern.ch/event/539093/'
+  year: 2017
 
 - name : photon17
   description: Photon 2017
   category: conference
+  url: 'https://indico.cern.ch/event/604619/'
+  year: 2017
 
 - name : dis17
   description: Deep Inelastic Scattering (2017)
   category: conference
+  url: 'https://indico.cern.ch/event/568360/'
+  year: 2017
 
 - name : moriond17
   description: 'Rencontres de Moriond 2017'
   category: conference
+  url: 'https://moriond.in2p3.fr/QCD/2017/'
+  year: 2017
 
 - name : llwi17
   description: Lake Louise Winter Institute 2017
   category: conference
+  url: 'https://indico.cern.ch/event/531113/'
+  year: 2017
 
 - name : sfjhf17
   description: Sante Fe Jets and Heavy Flavor Workshop 2017
   category: conference
+  url: 'https://indico.fnal.gov/event/12423/'
+  year: 2017
 
 - name : wwnd17
   description: The 33th Winter Workshop on Nuclear Dynamics (2017)
   category: conference
+  url: 'https://indico.cern.ch/event/555216/'
+  year: 2017
 
 - name : sqm17
   description: 'Strangeness in Quark Matter 2017'
   category: conference
+  url: 'https://indico.cern.ch/event/576735/overview'
+  year: 2017
 
 - name : qm17
   description: Quark Matter 2017
   category: conference
+  url: 'https://indico.cern.ch/event/433345/'
+  year: 2017
 
 - name : ghp17
   description: '7th Workshop of the APS Topical Group on Hadronic Physics (2017)'
   category: conference
+  url: 'https://indico.jlab.org/event/160/'
+  year: 2017
 
 # 2016
 - name : sqm16
   description: 'Strangeness in Quark Matter 2016'
   category: conference
+  url: 'https://indico.cern.ch/event/403913/overview'
+  year: 2016
 
 - name : hp16
   description: Hard Probes (2016)
   category: conference
+  url: 'https://indico.cern.ch/event/502239/'
+  year: 2016
 
 - name : spin16
   description: 'Spin 2016'
   category: conference
+  url: 'https://indico.cern.ch/event/570680/'
+  year: 2016
 
 - name : zs16
   description: Zimányi School 2016
   category: conference
+  url: 'http://zimanyischool.kfki.hu/16/'
+  year: 2016
 
 - name : inpc16
   description: International Nuclear Physics Conference 2016
   category: conference
+  url: 'https://pos.sissa.it/281/'
+  year: 2016
 
 - name : ismd16
   description: 'International Symposium on Multiparticle Dynamics (2016)'
   category: conference
+  url: 'https://indico.cern.ch/event/432527/'
+  year: 2016
 
 - name : ichep16
   description: 'International Conference on High Energy Physics (2016)'
   category: conference
+  url: 'https://inspirehep.net/conferences/1402552'
+  year: 2016
 
 - name : qcdn16
   description: 'Workshop on the QCD Structure of the Nucleon (2016)'
   category: conference
+  url: 'https://indico.desy.de/event/14233/'
+  year: 2016
 
 - name: icnfp16
   description: International Conference on New Frontiers in Physics (2016)
   category: conference
+  url: 'https://indico.cern.ch/event/442094/'
+  year: 2016
 
 - name : aum16
   description: 'RHIC & AGS Annual Users Meeting (2016)'
   category: conference
+  url: 'https://www.bnl.gov/aum2016/'
+  year: 2016
 
 # 2015
 - name : qm15
   description: Quark Matter 2015
   category: conference
+  url: 'https://indico.cern.ch/event/355454/'
+  year: 2015
 
 # 2014
 - name : qm14
   description: Quark Matter 2014
   category: conference
+  url: 'https://indico.cern.ch/event/219436/'
+  year: 2014
 
 ##########################################################################
 # Detector

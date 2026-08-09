@@ -29,14 +29,14 @@ of the materials is pending. Thank you for your patience!
 {{ site.hr }}
 
 {% for year in page.years %}
-{% assign c4y=site.data.conferences | where_exp: "item", "item.year==year" | sort: "title" %}
+{% assign c4y=site.data.keywords | where: "category", "conference" | where_exp: "item", "item.year==year" | sort: "description" %}
 <h5>{{ year }}</h5>
 {% for conference in c4y %}
 {% capture link %}{%- include navigation/zenodo_query.md name=conference.name tag='Presentations' -%}{% endcapture %}
 
 <table width="100%">
   <tr>
-    <td width="60%"><nobr><a href="{{ conference.url }}" target="_blank">{{ conference.title }}</a></nobr></td>
+    <td width="60%"><nobr><a href="{{ conference.url }}" target="_blank">{{ conference.description }}</a></nobr></td>
     <td width="30%"><nobr>{{ link }}</nobr></td>
     {% if conference.authors %}
     <td width="10%"><nobr><a href="{{ conference.authors }}" target="_blank">Author list</a></nobr></td>
