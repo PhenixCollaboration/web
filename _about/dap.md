@@ -44,9 +44,9 @@ how to add or edit content on this site please see the
 In addition to serving materials hosted locally on this website it has another important function i.e. to serve as a portal
 to PHENIX resources placed on (or using) the following platforms:
 * {% include navigation/pagelink.md folder=site.results name='zenodo' tag='Zenodo'-%}, an open science digital repository at CERN.
-* {% include navigation/pagelink.md folder=site.results name='hepdata' tag='HEPData' -%}, a CERN-based repository for publication-related data.
+* {% include navigation/findlink.md name='HEPData' tag='HEPData' -%}, a CERN-based repository for publication-related data.
 * {% include navigation/pagelink.md folder=site.analysis name='rivet' tag='Rivet' -%}, a toolkit for validation of MC generators and code preservation.
-* {% include navigation/pagelink.md folder=site.analysis name='reana' tag='Reana' -%}, a platform for reproducible analysis.
+* {% include navigation/pagelink.md folder=site.software name='reana' tag='Reana' -%}, a platform for reproducible analysis.
 * {% include navigation/findlink.md name='github' tag='GitHub'-%}: where PHENIX maintains a set of repositories.
 * {% include navigation/pagelink.md name='inspire' folder=site.results tag='Inspire' %}: a trusted community hub helping researchers find accurate scholarly information.
 

@@ -22,7 +22,7 @@ through some of the
 
 For quickstart instructions on how to take advantage of
 running different versiond of ROOT in Docker containers please see the
-{% include navigation/pagelink.md folder=site.analysis name='docker_root' tag='"Running ROOT in Containers"' %} page.
+{% include navigation/pagelink.md folder=site.software name='docker_root' tag='"Running ROOT in Containers"' %} page.
 
 ##### What is Docker?
 Docker is a OS-level virtualization platform which allows complete software
@@ -37,7 +37,7 @@ by the developer, compiled user code and all the necessary libraries and
 dependencies in a self-contained, portable package which can be run on any
 machine where Docker is installed. One of the motivations to consider Docker
 is its central role in the framework for reproducible analysis -
-{% include navigation/pagelink.md folder=site.analysis name='reana' tag='REANA' -%}.
+{% include navigation/pagelink.md folder=site.software name='reana' tag='REANA' -%}.
 
 **Docker can be
 {% include_cached navigation/findlink.md name='docker_install' tag=' easily installed ' %}
@@ -66,7 +66,7 @@ for details. Brief notes on how to do this on the interactive
 {% include_cached navigation/findlink.md name='sdcc' tag='SDCC' %}
 nodes at BNL
 can be found on the 
-{% include navigation/pagelink.md folder=site.analysis name='docker_root' tag='"Running ROOT in Containers"' %}
+{% include navigation/pagelink.md folder=site.software name='docker_root' tag='"Running ROOT in Containers"' %}
 page.
 
 {{ site.hr }}
@@ -100,7 +100,7 @@ straightforward and is explained in the *"Volumes"* section below.
 in early 2021 ROOT version 5.34.36 was in use on interactive nodes of BNL SDCC. Using a consistent
 version of ROOT may be important for reproducibility of analyses and other purposes e.g. to ensure
 software compatibility. Specific instructions for **running ROOT5 using Docker** are given on the
-{% include navigation/pagelink.md folder=site.analysis name='docker_root' tag='"Running ROOT in Containers"'%} page.
+{% include navigation/pagelink.md folder=site.software name='docker_root' tag='"Running ROOT in Containers"'%} page.
 4. Platorm dependency - this is not a large issue but certain host systems may require
 extra runtime settings, see the *Windows* section below for an example.
 {{ site.hr }}

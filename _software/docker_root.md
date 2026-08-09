@@ -11,7 +11,7 @@ layout: newbase
 This page was created as a quick reference for running different versions
 of ROOT in Docker containers. For technical details and reasons to use various
 command line options please see the
-{% include navigation/pagelink.md folder=site.analysis name='docker' tag='"Docker technical notes"'%} page.
+{% include navigation/pagelink.md folder=site.software name='docker' tag='"Docker technical notes"'%} page.
 
 The PHENIX Collaboraiton published a small selection of Docker images on
 {% include navigation/findlink.md name='docker_hub' tag='Docker Hub' %} for everyone's use. For that
@@ -44,7 +44,7 @@ define *different* volumes to be mounted, as necessary - see the section below.
 ##### Sharing files between the host and the container
 In order to share the filesystem between the host machine and the Docker container one
 needs to use the "-v" option as explained on the
-{% include navigation/pagelink.md folder=site.analysis name='docker' tag='"technical notes"'%} page.
+{% include navigation/pagelink.md folder=site.software name='docker' tag='"technical notes"'%} page.
 For example, if the user has created a Docker volume called "myvolume" (and potentially
 populated is with data on the local host) it will be accessible in the ROOT5 container as the "/user"
 folder if the following command is used (and assuming the '/user' folder is defined in the image):
