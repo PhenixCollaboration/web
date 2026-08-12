@@ -9,11 +9,11 @@ category: event
 {% include images/image.md name='quartercut_zdc' width=450 %}
 
 ##### Write-ups
-{% include documents/doc.md category='detector' type='writeup' tag='zdc' %}
+{% include_cached documents/doc.md category='detector' type='writeup' tag='zdc' %}
 
 
 ##### Publications
-{% include documents/doc.md category='detector' type='publication' tag='zdc' %}
+{% include_cached documents/doc.md category='detector' type='publication' tag='zdc' %}
 
 ##### Presentations
-{% include documents/doc.md category='detector' type='presentation' tag='zdc' %}
+{% include_cached documents/doc.md category='detector' type='presentation' tag='zdc' %}

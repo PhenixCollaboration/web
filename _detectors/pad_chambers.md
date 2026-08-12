@@ -17,14 +17,14 @@ PC1 is essential for the 3D momentum determination by providing the z-coordinate
 
 <hr/>
 #### Theses
-{% include documents/doc.md category='detector' type='thesis' tag='pad chamber' %}
+{% include_cached documents/doc.md category='detector' type='thesis' tag='pad chamber' %}
 
 <hr/>
 #### Publications
-{% include documents/doc.md category='detector' type='publication' tag='pad chamber' %}
+{% include_cached documents/doc.md category='detector' type='publication' tag='pad chamber' %}
 
 #### Presentations
-{% include documents/doc.md category='detector' type='presentation' tag='pad chamber' %}
+{% include_cached documents/doc.md category='detector' type='presentation' tag='pad chamber' %}
 
 
 <hr/>

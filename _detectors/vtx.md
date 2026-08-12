@@ -10,7 +10,7 @@ category: central
 [VTX -- Detector Basics]({{ '/assets/detectors/vtx/2019_VTX_Technical_Note.pdf' | relative_url }})
 
 ##### Publications
-{% include documents/doc.md category='detector' type='publication' tag='vtx' %}
+{% include_cached documents/doc.md category='detector' type='publication' tag='vtx' %}
 
 ##### Presentations
-{% include documents/doc.md category='detector' type='presentation' tag='vtx' %}
+{% include_cached documents/doc.md category='detector' type='presentation' tag='vtx' %}

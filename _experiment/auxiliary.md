@@ -26,7 +26,7 @@ title: Misc Info
 ##### Run Configuration
 {% include navigation/pagelink.md folder=site.detectors name='run_configuration_gallery' tag='Run Configuration Gallery' %}
 ##### Summaries
-{%- include documents/doc.md category='summary' -%}
+{%- include_cached documents/doc.md category='summary' -%}
 
 <hr/>
 {% include images/generic_gallery.md type="run_info" gallery="aux" title="Archived images of run summary tables (click for a larger image)" %}

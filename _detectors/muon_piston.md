@@ -9,4 +9,4 @@ category: muon
 {% include title.md %}
 
 ##### Presentations
-{% include documents/doc.md category='detector' type='presentation' tag='mpc' %}
+{% include_cached documents/doc.md category='detector' type='presentation' tag='mpc' %}

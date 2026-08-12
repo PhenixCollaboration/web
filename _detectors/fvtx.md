@@ -7,7 +7,7 @@ category: muon
 {% include layouts/find_title.md name=page.name %}
 
 ##### References
-{% include documents/doc.md category='detector' type='bup' tag='fvtx' %}
+{% include_cached documents/doc.md category='detector' type='bup' tag='fvtx' %}
 
 ##### Publications
-{% include documents/doc.md category='detector' type='publication' tag='fvtx' %}
+{% include_cached documents/doc.md category='detector' type='publication' tag='fvtx' %}

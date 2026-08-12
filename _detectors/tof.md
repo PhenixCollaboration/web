@@ -24,13 +24,13 @@ slats and 1920 readout channels.  There are eight panels in sector 1 covering th
 sector 0 covering full 22.5 degrees in azimuth and the innermost rapidity range.
 
 ##### Publications
-{% include documents/doc.md category='detector' type='publication' tag='tof' %}
+{% include_cached documents/doc.md category='detector' type='publication' tag='tof' %}
 
 ##### Theses
-{% include documents/doc.md category='detector' type='thesis' tag='tof' %}
+{% include_cached documents/doc.md category='detector' type='thesis' tag='tof' %}
 
 ##### Presentations
-{% include documents/doc.md category='detector' type='presentation' tag='tof' %}
+{% include_cached documents/doc.md category='detector' type='presentation' tag='tof' %}
 
 ##### Variables and Accessors
 These “get” methods give access to the TOF variables used for analysis. The variable type, name of the get method, and a brief description are given below.

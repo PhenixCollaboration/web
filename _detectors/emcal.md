@@ -7,17 +7,17 @@ category: central
 {% include layouts/find_title.md name=page.name %}
 
 ##### Write-ups
-{% include documents/doc.md category='detector' type='writeup' tag='emcal' %}
+{% include_cached documents/doc.md category='detector' type='writeup' tag='emcal' %}
 
 ##### Theses
-{% include documents/doc.md category='detector' type='thesis' tag='emcal' %}
+{% include_cached documents/doc.md category='detector' type='thesis' tag='emcal' %}
 
 ##### Publications
-{% include documents/doc.md category='detector' type='publication' tag='emcal' %}
-{% include documents/doc.md category='detector' type='preprint' tag='emcal' %}
+{% include_cached documents/doc.md category='detector' type='publication' tag='emcal' %}
+{% include_cached documents/doc.md category='detector' type='preprint' tag='emcal' %}
 
 ##### Presentations
-{% include documents/doc.md category='detector' type='presentation' tag='emcal' %}
+{% include_cached documents/doc.md category='detector' type='presentation' tag='emcal' %}
 
 {% comment %}
 ##### Detector Overview

@@ -6,10 +6,10 @@ layout: newbase
 {% include title.md %}
 
 ##### Write-ups
-{% include documents/doc.md category='detector' type='writeup' tag='magnet' %}
+{% include_cached documents/doc.md category='detector' type='writeup' tag='magnet' %}
 
 ##### Full field map
-{% include documents/doc.md category='detector' type='dataset' tag='magnet' %}
+{% include_cached documents/doc.md category='detector' type='dataset' tag='magnet' %}
 
 
 ##### The Central Magnet

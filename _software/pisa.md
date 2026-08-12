@@ -12,8 +12,8 @@ simulations performed in PHENIX. Please see the links below for
 basic introduction to this software.
 
 #### Presentations
-{% include documents/doc.md category='physics' type='presentation' tag='pisa' %}
+{% include_cached documents/doc.md category='physics' type='presentation' tag='pisa' %}
 
 #### Writeups
-{% include documents/doc.md category='software' type='writeup' tag='pisa' %}
+{% include_cached documents/doc.md category='software' type='writeup' tag='pisa' %}
 

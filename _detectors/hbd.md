@@ -27,7 +27,7 @@ The Hadron Blind Detector was a windowless Cherenkov detector with a 50cm
 long radiator operated with pure CF<sub>4</sub>, in a proximity focus
 configuration. For an introduction to GEM detectors please see
 
-{% include documents/doc.md category='detector' type='publication' tag='sauli_gem' %}
+{% include_cached documents/doc.md category='detector' type='publication' tag='sauli_gem' %}
 
 A triple GEM detector element avalanches
 the photoelectrons produced in a 350nm CsI photocathode,
@@ -60,17 +60,17 @@ done at the Stony Brook University. The analog and digital electronics
 were developed and built by BNL Instrumentation and Columbia University.
 
 ##### Detector Proposal
-{% include documents/doc.md category='detector' type='proposal' tag='hbd' %}
+{% include_cached documents/doc.md category='detector' type='proposal' tag='hbd' %}
 
 ##### Select Theses
-{% include documents/doc.md category='detector' type='thesis' tag='hbd' %}
+{% include_cached documents/doc.md category='detector' type='thesis' tag='hbd' %}
 
 ##### Papers and Publications
-{% include documents/doc.md category='detector' type='publication' tag='hbd' %}
+{% include_cached documents/doc.md category='detector' type='publication' tag='hbd' %}
 
 ##### Internal Presentations
-{% include documents/doc.md category='detector' type='presentation' tag='hbd' %}
+{% include_cached documents/doc.md category='detector' type='presentation' tag='hbd' %}
 
 ##### Conference Presentations
-{% include documents/doc.md category='detector' type='conference presentation' tag='hbd' %}
+{% include_cached documents/doc.md category='detector' type='conference presentation' tag='hbd' %}
 

@@ -12,8 +12,8 @@ The EMCal/RICH trigger (ERT) selects events with high-p<sub>T</sub> electromagne
 the presence of heavy flavor decays.
 
 #### References
-{% include documents/doc.md category='detector' tag='ert' %}
-{% include documents/doc.md category='physics' tag='ert' %}
+{% include_cached documents/doc.md category='detector' tag='ert' %}
+{% include_cached documents/doc.md category='physics' tag='ert' %}
 
 
 

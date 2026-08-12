@@ -1529,6 +1529,126 @@
   description: Z-boson
   category: physics
 
+- name : mpi
+  description: Multi-parton interaction
+  category: physics
+
+- name : suppression
+  description: Compared to scaled pp yield
+  category: physics
+
+- name : enhancement
+  description: Compared to scaled pp yield
+  category: physics
+
+- name : pdf
+  description: Parton distribution function
+  category: physics
+
+- name : ff
+  description: Fragmentation function
+  category: physics
+
+- name : triangular
+  description: V3 flow
+  category: physics
+
+- name : thermal
+  description: Thermal
+  category: physics
+
+- name : teff
+  description: Effective temperature
+  category: physics
+
+- name : non-prompt
+  description: Photon, J/Psi...
+  category: physics
+
+- name : recombination
+  description: Recombination
+  category: physics
+
+- name : coalescence
+  description: Coalescence
+  category: physics
+
+- name : lmr
+  description: Low mass region, dielectrons
+  category: physics
+
+- name : imr
+  description: Intermediate mass region, dielectrons
+  category: physics
+
+- name : hmr
+  description: High mass region, dielectrons
+  category: physics
+
+- name : machine learning
+  description: Machine learning
+  category: physics
+
+- name : rapidity
+  description: Rapidity
+  category: physics
+
+- name : pseudorapidity
+  description: Pseudorapidity
+  category: physics
+
+- name : baryon
+  description: Baryon
+  category: physics
+
+- name : meson
+  description: Meson
+  category: physics
+
+- name : event activity
+  description: Event activity
+  category: physics
+
+- name : viscosity
+  description: Viscosity
+  category: physics
+
+- name : participant
+  description: Participant
+  category: physics
+
+- name : spectator
+  description: Spectator
+  category: physics
+
+- name : initial state
+  description: Initial state
+  category: physics
+
+- name : final state
+  description: Final state
+  category: physics
+
+- name : effect
+  description: Effect
+  category: physics
+
+- name : transverse mass
+  description: Transverse mass
+  category: physics
+
+- name : substructure
+  description: Substructure
+  category: physics
+
+- name : conversion
+  description: Conversion
+  category: physics
+
+- name : angular
+  description: Angular
+  category: physics
+
 # Simulation software
 - name : hijing
   description: <em>HIJING</em> - a type of Event Generator

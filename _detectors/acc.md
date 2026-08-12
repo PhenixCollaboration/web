@@ -14,7 +14,7 @@ material with an index of refraction of n=1.0113.  It occupies the full acceptan
 sector 1 in the west arm.
 
 #### Presentations
-{% include documents/doc.md category='detector' type='presentation' tag='aerogel' %}
+{% include_cached documents/doc.md category='detector' type='presentation' tag='aerogel' %}
 
 #### Aerogel analysis variables
 

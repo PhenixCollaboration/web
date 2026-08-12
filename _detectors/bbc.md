@@ -7,7 +7,7 @@ category: event
 {% include layouts/find_title.md name=page.name %}
 
 ##### Write-ups
-{% include documents/doc.md category='detector' type='writeup' tag='bbc' %}
+{% include_cached documents/doc.md category='detector' type='writeup' tag='bbc' %}
 
 ##### Presentations
-{% include documents/doc.md category='detector' type='presentation' tag='bbc' %}
+{% include_cached documents/doc.md category='detector' type='presentation' tag='bbc' %}
