@@ -48,6 +48,97 @@
   category: general
 
 # Conferences
+# 2026
+- name : aum26
+  description: 'RHIC/AGS Annual Users'' Meeting (2026)'
+  category: conference
+  url: 'https://www.bnl.gov/rhicagsaum/'
+  year: 2026
+
+- name : dis26
+  description: 'Deep Inelastic Scattering (2026)'
+  category: conference
+  url: 'https://agenda.infn.it/event/47074/overview'
+  year: 2026
+
+- name : extreme26
+  description: 'QCD in Extreme Conditions (2026)'
+  category: conference
+  url: 'https://indico.ibs.re.kr/event/1158/'
+  year: 2026
+
+- name : hfwinc26
+  description: 'Heavy Flavor Production in Hadron and Nuclear Collisions (2026)'
+  category: conference
+  url: 'https://indico.cern.ch/event/1620073/'
+  year: 2026
+
+- name : hp26
+  description: 'Hard Probes (2026)'
+  category: conference
+  url: 'https://indico.cern.ch/event/1428985/'
+  year: 2026
+
+- name : ichep26
+  description: 'International Conference on High Energy Physics (2026)'
+  category: conference
+  url: 'https://ichep2026.org/'
+  year: 2026
+
+- name : icnfp26
+  description: 'International Conference on New Frontiers in Physics (2026)'
+  category: conference
+  url: 'https://indico.cern.ch/event/1571736/'
+  year: 2026
+
+- name : ismd26
+  description: 'International Symposium on Multiparticle Dynamics (2026)'
+  category: conference
+  url: 'https://indico.cern.ch/event/1593982/'
+  year: 2026
+
+- name : jinrsw26
+  description: 'Spin Physics ahead of NICA SPD (2026)'
+  category: conference
+  url: 'https://indico.jinr.ru/event/5864/overview'
+  year: 2026
+
+- name : menu26
+  description: 'Meson-Nucleon Physics and the Structure of Nucleon (2026)'
+  category: conference
+  url: 'https://indico.cfnssbu.physics.sunysb.edu/event/668/'
+  year: 2026
+
+- name : moriond26
+  description: 'Rencontres de Moriond (2026)'
+  category: conference
+  url: 'https://moriond.in2p3.fr/2026/QCD/'
+  year: 2026
+
+- name : pic26
+  description: 'Physics in Collision (2026)'
+  category: conference
+  url: 'http://vietnam.in2p3.fr/2026/pic/'
+  year: 2026
+
+- name : sqm26
+  description: 'Strangeness in Quark Matter (2026)'
+  category: conference
+  url: 'https://indico.global/e/sqm2026'
+  year: 2026
+
+- name : wpcf26
+  description: 'Workshop on Particle Correlations and Femtoscopy (2026)'
+  category: conference
+  url: 'https://wpcf2026.elte.hu/'
+  year: 2026
+
+- name : xqcd26
+  description: 'Excited QCD (2026)'
+  category: conference
+  url: 'https://indico.fis.ucm.es/event/35/'
+  year: 2026
+
 # 2025
 - name : athic25
   description: '10th Asian Triangle Heavy-Ion Conference (2025)'
@@ -1562,7 +1653,7 @@
   category: physics
 
 - name : non-prompt
-  description: Photon, J/Psi...
+  description: 'Photon - J/Psi...'
   category: physics
 
 - name : recombination
@@ -1574,15 +1665,15 @@
   category: physics
 
 - name : lmr
-  description: Low mass region, dielectrons
+  description: 'Low mass region - dielectrons'
   category: physics
 
 - name : imr
-  description: Intermediate mass region, dielectrons
+  description: 'Intermediate mass region - dielectrons'
   category: physics
 
 - name : hmr
-  description: High mass region, dielectrons
+  description: 'High mass region - dielectrons'
   category: physics
 
 - name : rapidity
