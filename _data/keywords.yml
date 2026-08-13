@@ -1585,10 +1585,6 @@
   description: High mass region, dielectrons
   category: physics
 
-- name : machine learning
-  description: Machine learning
-  category: physics
-
 - name : rapidity
   description: Rapidity
   category: physics
@@ -1676,6 +1672,11 @@
 
 
 # Misc software
+
+- name : machine learning
+  description: Machine learning
+  category: software
+
 - name : database
   description: Database components of the PHENIX computing framework
   category: software
