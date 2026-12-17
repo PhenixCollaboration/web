@@ -23,6 +23,10 @@
   description: PHOBOS - an experiment at RHIC
   category: general
 
+- name : brahms
+  description: BRAHMS - an experiment at RHIC
+  category: general
+
 - name : star
   description: STAR - an experiment at RHIC
   category: general
@@ -49,6 +53,13 @@
 
 # Conferences
 # 2026
+
+- name : zs26
+  description: 'Zimanyi School 2026'
+  category: conference
+  url: 'https://zimanyischool.kfki.hu/26/'
+  year: 2026
+
 - name : aum26
   description: 'RHIC/AGS Annual Users'' Meeting (2026)'
   category: conference
@@ -1763,6 +1774,10 @@
 
 
 # Misc software
+
+- name : ai
+  description: Artificial Intelligence
+  category: software
 
 - name : machine learning
   description: Machine learning
