@@ -2,6 +2,7 @@
 name: conferences
 layout: newbase
 years:
+# - 2027
 - 2026
 - 2025
 - 2024
